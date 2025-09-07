@@ -1,0 +1,11 @@
+opencv-python
+mediapipe
+numpy
+pandas
+scikit-learn
+torch
+torchvision
+pynput
+psutil
+plyer
+pywin32; platform_system == "Windows"
